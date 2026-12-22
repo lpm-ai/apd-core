@@ -1,0 +1,33 @@
+---
+title: VODKA GPU Performance Database (Sourced Community Benchmarks)
+homepage: https://vodkagta.com/benchmarks/database
+category: Software
+description: An open, source-linked dataset of 131 community and upstream GPU benchmark reports for the open-source Direct3D 12 compatibility layer VODKA (skuza-oss/vodka). Every row records GPU model, CPU/RAM, driver, OS, VODKA build, console profile, resolution/upscaler settings, frame generation state, reported native FPS, 1% low FPS, capture duration, scene, evidence tier (A-D), and a direct URL to the original public report (GitHub issues/PRs, upstream README, X, YouTube, Reddit). Zero estimated or interpolated FPS values are included. Covers 34+ NVIDIA RTX (20/30/40/50 series) and AMD Radeon (RDNA 2/3/4) GPUs across Windows and Linux Proton.
+version: 1.0
+keywords: gpu, benchmarks, directx12, frame-time, hardware, gaming, performance, csv, json, open data
+image:
+temporal: 2026-12 snapshot
+spatial: global
+access_level: public
+copyrights:
+accrual_periodicity: irregular
+specification: https://vodkagta.com/benchmarks/database#tier-h
+data_quality: true
+data_dictionary: https://vodkagta.com/benchmarks/database
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Vodka GTA
+    web: https://vodkagta.com/
+organization:
+issued_time: 2026.12
+sources:
+  - name: Full benchmark dataset (CSV, 131 sourced rows)
+    access_url: https://vodkagta.com/_a/vodka-gpu-performance-database.96fee9aed4.csv
+  - name: Hugging Face Datasets mirror (CSV + JSON)
+    access_url: https://huggingface.co/datasets/aipaddy/vodka-gpu-benchmarks
+references:
+  - title: Interactive GPU Performance Database & per-GPU pages
+    reference: https://vodkagta.com/benchmarks/database
+  - title: 8 GB VRAM Benchmark Study
+    reference: https://vodkagta.com/benchmarks/8gb-vram
